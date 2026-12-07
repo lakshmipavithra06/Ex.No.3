@@ -137,8 +137,8 @@ I observed that this technique makes it easier to understand and compare informa
 
 ### Definition:
 
->Preceding Question Prompting is a technique in Prompt Engineering where I provide one or more questions before asking the main question. These initial questions help establish the context of the topic and guide the AI towards generating a more relevant and meaningful response.
->In this technique, the AI uses the information from the preceding questions to understand the situation before answering the main question. It is useful when a topic requires background information, detailed explanations, or problem-solving.
+Preceding Question Prompting is a technique in Prompt Engineering where I provide one or more questions before asking the main question. These initial questions help establish the context of the topic and guide the AI towards generating a more relevant and meaningful response.
+In this technique, the AI uses the information from the preceding questions to understand the situation before answering the main question. It is useful when a topic requires background information, detailed explanations, or problem-solving.
 
 ### How It Works:
 
